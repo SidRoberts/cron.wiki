@@ -4,6 +4,8 @@
 composer require sidroberts/cron
 ```
 
+For more information on the available releases, check out the [Changelog](https://github.com/SidRoberts/cron/releases).
+
 
 
 ## Usage
