@@ -1,3 +1,9 @@
+## Purpose
+
+This library is designed for development workflows that would benefit from having scheduled tasks defined in PHP or at least in the same codebase as the rest of the code.
+
+
+
 ## Installation
 
 ```bash
@@ -11,8 +17,6 @@ For more information on the available releases, check out the [Changelog](https:
 ## Usage
 
 Cron Jobs are handled by `Sid\Cron\Manager` and it determines which jobs are due at any given time.
-
-
 
 ```php
 $job1 = new \Sid\Cron\Job(
