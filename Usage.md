@@ -1,4 +1,4 @@
-Cron Jobs are handled by `Sid\Cron\Manager` and it determines which jobs are due at any given time.
+Cron Jobs are handled by [`Sid\Cron\Manager`](https://github.com/SidRoberts/cron/blob/2.0.x/src/Manager.php) and it determines which jobs are due at any given time.
 
 ```php
 $job1 = new \Sid\Cron\Job(
