@@ -1,4 +1,4 @@
-It is possible to build a Cron manager from an array using the Factory class:
+It is possible to build a Cron manager from an array using the [Factory class](https://github.com/SidRoberts/cron/blob/2.0.x/src/Factory.php):
 
 ```php
 $cron = \Sid\Cron\Factory::buildFromArray(
